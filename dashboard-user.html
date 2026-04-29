@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PROSPERA+ Jobs</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+   <h2>PROSPERA+</h2>
+    <nav>
+    <a href="#">Vagas</li>
+    <a href="#">Perfil</li>
+    <a href="#" onclick="logout()">Sair</a>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+
+    <!-- PERFIL -->
+     <div class="profile-card">
+      <h2 id="userName">Nome do Usuário</h2>
+      <p>Email: <span id="userEmail"></span></p>
+
+
+      <textarea id="skills" placeholder="Suas habilidades (Ex: Excel, Marketing...)"></textarea>
+
+      <button onclick="saveProfile()">Salvar Perfil</button>
+     </div>
+
+     <!-- VAGAS -->
+      <div class="jobs-section">
+        <h2>Vagas Disponíveis</h2>
+        <div id="jobContainer"></div>
+          </div>
+
+
+
+        <div class="job-card">
+          <h3>Assistente Administrativo</h3>
+          <p>Empresa: ABC Ltda</p>
+
+          <button>Candidatar-se</button>
+        </div>
+
+
+        <div class="job-card">
+          <h3>Marketing Digital</h3>
+          <p>Empresa: XYZ Angola</p>
+
+          <button>Candidatar-se</button>
+        </div>
+
+      </div>
+
+
+    <script src="js/app.js"></script>
+
+    
+</body>
+</html>

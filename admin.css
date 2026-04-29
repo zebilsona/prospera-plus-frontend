@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    font-family: Ariel;
+    display: flex;
+    background: #f4f6f9;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #111;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    color: #00ff99;
+    margin-bottom: 20px;
+}
+
+.sidebar button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    background: #222;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.sidebar button:hover {
+    background: #00ff99;
+    color: black;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+.content-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-height: 300px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}

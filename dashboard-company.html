@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresa - PROSPERA+ Jobs</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+   <h2>PROSPERA+ Empresas</h2>
+    <nav>
+    <a href="#">Minhas Vagas</a>
+    <a href="#" onclick="logout()">Sair</a>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+
+    <!-- CRIAR VAGA -->
+     <div class="profile-card">
+      <h2>Criar Nova Vaga</h2>
+
+      <input type="text" id="joTitle" placeholder="Títule da vaga">
+      <input type="text" id="jobCompany" placeholder="Nome da empresa">
+      <textarea id="jobDescription" placeholder="Descrição da vaga"></textarea>
+
+      <button onclick="createJob()">Publicar Vaga</button>
+     </div>
+
+     <!-- LISTA DE VAGAS -->
+      <div class="jobs-section">
+        <h2>Minhas Vagas</h2>
+        <div id="jobList"></div>
+        
+        <h2>Candidatos</h2>
+        <div id="candidatesList"></div>
+      </div>
+
+  </div>
+
+    <script src="js/app.js"></script>
+
+    
+</body>
+</html>
